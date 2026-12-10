@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Blog | Casa Bigotes</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="estilos.css" />
+    <link rel="icon" href="imagenes/huella.svg" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-md navbar-dark menu">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">Casa Bigotes</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menu"
+          aria-controls="menu"
+          aria-expanded="false"
+          aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <div class="navbar-nav ms-auto">
+            <a class="nav-link" href="index.html">Inicio</a>
+            <a class="nav-link" href="nosotros.html">Nosotros</a>
+            <a class="nav-link" href="tienda.html">Tienda</a>
+            <a class="nav-link" href="contacto.html">Contacto</a>
+            <a class="nav-link active" href="blog.html" aria-current="page">Blog</a>
+            <a class="nav-link" href="noticias.html">Noticias</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container py-4">
+      <h1 class="fw-bold">Blog</h1>
+      <div class="row g-4">
+        <aside class="col-12 col-md-4 order-md-2">
+          <h2 class="h5">Temas</h2>
+          <nav class="d-flex flex-wrap gap-2 mb-4" aria-label="Temas del blog">
+            <a class="btn btn-outline-success btn-sm" href="#tema1">Llegada a casa</a>
+            <a class="btn btn-outline-success btn-sm" href="#tema2">Juegos</a>
+            <a class="btn btn-outline-success btn-sm" href="#tema3">Convivencia</a>
+          </nav>
+          <div class="clearfix">
+            <img src="imagenes/equipo.jpg" class="img-fluid rounded-circle float-start fotoEquipo me-2" alt="Luna" />
+            <h2 class="h5">
+              <i class="bi bi-people" aria-hidden="true"></i>
+              El equipo
+            </h2>
+            <p>Ana y Luis comparten lo que aprenden cuidando a los gatos de Casa Bigotes.</p>
+          </div>
+        </aside>
+        <div class="col-12 col-md-8 order-md-1">
+          <article id="tema1" class="card mb-3">
+            <div class="row g-0 align-items-center">
+              <div class="col-sm-4"><img src="imagenes/gato1.jpg" class="img-fluid rounded fotoFicha" alt="Luna" /></div>
+              <div class="col-sm-8">
+                <div class="card-body">
+                  <p class="small text-success mb-1">
+                    <i class="bi bi-journal-text" aria-hidden="true"></i>
+                    Llegada a casa
+                  </p>
+                  <h2 class="h5">El primer rincón de Luna</h2>
+                  <p>
+                    Cuando Luna llegó, elegimos una habitación tranquila y dejamos su manta cerca de la ventana. Desde allí
+                    pudo observar la casa y acercarse a nosotros a su ritmo.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article id="tema2" class="card mb-3">
+            <div class="row g-0 align-items-center">
+              <div class="col-sm-4"><img src="imagenes/gatojuego.jpg" class="img-fluid rounded fotoFicha" alt="Milo" /></div>
+              <div class="col-sm-8">
+                <div class="card-body">
+                  <p class="small text-success mb-1">
+                    <i class="bi bi-journal-text" aria-hidden="true"></i>
+                    Juegos
+                  </p>
+                  <h2 class="h5">La pelota favorita de Milo</h2>
+                  <p>
+                    A Milo le gusta perseguir su pelota. En el refugio despejamos un espacio y la hacemos rodar por el suelo.
+                    Cuando se cansa, la guarda debajo de la silla.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article id="tema3" class="card mb-3">
+            <div class="row g-0 align-items-center">
+              <div class="col-sm-4"><img src="imagenes/gatoluna.jpg" class="img-fluid rounded fotoFicha" alt="Nube" /></div>
+              <div class="col-sm-8">
+                <div class="card-body">
+                  <p class="small text-success mb-1">
+                    <i class="bi bi-journal-text" aria-hidden="true"></i>
+                    Convivencia
+                  </p>
+                  <h2 class="h5">Un lugar tranquilo para Nube</h2>
+                  <p>
+                    Nube prefiere observar desde su caja. Cuando viene una familia, le pedimos que se siente cerca y espere.
+                    Así Nube decide cuándo salir a saludar.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </main>
+    <footer class="menu text-white text-center py-3">Casa Bigotes · Salamanca, Ate</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

@@ -1,0 +1,53 @@
+body {
+  background-color: #fffaf3;
+  color: #302e29;
+}
+
+.menu {
+  background-color: #275744;
+}
+
+h1, h2 {
+  color: #275744;
+}
+
+.fotoGato {
+  height: 350px;
+  object-fit: cover;
+}
+
+@media (max-width: 767px) {
+  .fotoGato {
+    height: 220px;
+  }
+}
+
+.fotoFicha {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.fotoEquipo {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+}
+
+.menuLateral .nav-link {
+  color: #275744;
+}
+
+.menuLateral .nav-link.active {
+  background-color: #275744;
+}
+
+.historia {
+  height: 60vh;
+  overflow-y: auto;
+}
+
+.historia section {
+  min-height: 60vh;
+  padding: 1rem;
+}

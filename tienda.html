@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tienda | Casa Bigotes</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="estilos.css" />
+    <link rel="icon" href="imagenes/huella.svg" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-md navbar-dark menu">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">Casa Bigotes</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menu"
+          aria-controls="menu"
+          aria-expanded="false"
+          aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <div class="navbar-nav ms-auto">
+            <a class="nav-link" href="index.html">Inicio</a>
+            <a class="nav-link" href="nosotros.html">Nosotros</a>
+            <a class="nav-link active" href="tienda.html" aria-current="page">Tienda</a>
+            <a class="nav-link" href="contacto.html">Contacto</a>
+            <a class="nav-link" href="blog.html">Blog</a>
+            <a class="nav-link" href="noticias.html">Noticias</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container py-4">
+      <h1 class="fw-bold">Tienda</h1>
+      <p class="lead">Servicios gratuitos para conocer a nuestros gatos y preparar su adopción.</p>
+      <ul class="nav nav-tabs mb-3" role="tablist" aria-label="Servicios del refugio">
+        <li class="nav-item" role="presentation">
+          <button
+            class="nav-link active"
+            type="button"
+            role="tab"
+            id="tab-visitas"
+            data-bs-toggle="tab"
+            data-bs-target="#visitas"
+            aria-controls="visitas"
+            aria-selected="true">
+            Visitas al refugio
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button
+            class="nav-link"
+            type="button"
+            role="tab"
+            id="tab-orientacion"
+            data-bs-toggle="tab"
+            data-bs-target="#orientacion"
+            aria-controls="orientacion"
+            aria-selected="false">
+            Orientación de adopción
+          </button>
+        </li>
+      </ul>
+      <div class="tab-content">
+        <div class="tab-pane fade show active" role="tabpanel" id="visitas" aria-labelledby="tab-visitas" tabindex="0">
+          <div class="row g-3">
+            <div class="col-12 col-md-6 col-lg-4">
+              <article class="card h-100">
+                <img src="imagenes/gato1.jpg" class="img-fluid fotoFicha card-img-top" alt="Luna" />
+                <div class="card-body">
+                  <h2 class="h5">Visita a Luna</h2>
+                  <p>Le gusta observar la calle desde la ventana.</p>
+                  <span
+                    class="d-inline-block"
+                    tabindex="0"
+                    data-bs-toggle="tooltip"
+                    title="Incluye detalles de la actividad">
+                    <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#ficha00">
+                      Ver ficha
+                    </button>
+                  </span>
+                  <button
+                    type="button"
+                    class="btn btn-outline-success"
+                    data-bs-toggle="popover"
+                    data-bs-trigger="focus"
+                    data-bs-title="Atención"
+                    data-bs-content="Coordina tu visita antes de venir al refugio.">
+                    Información
+                  </button>
+                </div>
+              </article>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+              <article class="card h-100">
+                <img src="imagenes/gato2.jpg" class="img-fluid fotoFicha card-img-top" alt="Milo" />
+                <div class="card-body">
+                  <h2 class="h5">Visita a Milo</h2>
+                  <p>Le encanta seguir una pelota por el suelo.</p>
+                  <span
+                    class="d-inline-block"
+                    tabindex="0"
+                    data-bs-toggle="tooltip"
+                    title="Incluye detalles de la actividad">
+                    <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#ficha01">
+                      Ver ficha
+                    </button>
+                  </span>
+                  <button
+                    type="button"
+                    class="btn btn-outline-success"
+                    data-bs-toggle="popover"
+                    data-bs-trigger="focus"
+                    data-bs-title="Atención"
+                    data-bs-content="Coordina tu visita antes de venir al refugio.">
+                    Información
+                  </button>
+                </div>
+              </article>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+              <article class="card h-100">
+                <img src="imagenes/gato3.jpg" class="img-fluid fotoFicha card-img-top" alt="Nube" />
+                <div class="card-body">
+                  <h2 class="h5">Visita a Nube</h2>
+                  <p>Busca un rincón tranquilo para descansar.</p>
+                  <span
+                    class="d-inline-block"
+                    tabindex="0"
+                    data-bs-toggle="tooltip"
+                    title="Incluye detalles de la actividad">
+                    <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#ficha02">
+                      Ver ficha
+                    </button>
+                  </span>
+                  <button
+                    type="button"
+                    class="btn btn-outline-success"
+                    data-bs-toggle="popover"
+                    data-bs-trigger="focus"
+                    data-bs-title="Atención"
+                    data-bs-content="Coordina tu visita antes de venir al refugio.">
+                    Información
+                  </button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+        <div class="tab-pane fade" role="tabpanel" id="orientacion" aria-labelledby="tab-orientacion" tabindex="0">
+          <div class="row g-3">
+            <div class="col-12 col-md-6 col-lg-4">
+              <article class="card h-100">
+                <img src="imagenes/gato1.jpg" class="img-fluid fotoFicha card-img-top" alt="Luna" />
+                <div class="card-body">
+                  <h2 class="h5">Orientación para adoptar a Luna</h2>
+                  <p>Prepara un lugar de descanso para Luna.</p>
+                  <span
+                    class="d-inline-block"
+                    tabindex="0"
+                    data-bs-toggle="tooltip"
+                    title="Incluye detalles de la actividad">
+                    <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#ficha10">
+                      Ver ficha
+                    </button>
+                  </span>
+                  <button
+                    type="button"
+                    class="btn btn-outline-success"
+                    data-bs-toggle="popover"
+                    data-bs-trigger="focus"
+                    data-bs-title="Atención"
+                    data-bs-content="Orientación gratuita con cita previa.">
+                    Información
+                  </button>
+                </div>
+              </article>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+              <article class="card h-100">
+                <img src="imagenes/gato2.jpg" class="img-fluid fotoFicha card-img-top" alt="Milo" />
+                <div class="card-body">
+                  <h2 class="h5">Orientación para adoptar a Milo</h2>
+                  <p>Organiza una zona de juego para Milo.</p>
+                  <span
+                    class="d-inline-block"
+                    tabindex="0"
+                    data-bs-toggle="tooltip"
+                    title="Incluye detalles de la actividad">
+                    <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#ficha11">
+                      Ver ficha
+                    </button>
+                  </span>
+                  <button
+                    type="button"
+                    class="btn btn-outline-success"
+                    data-bs-toggle="popover"
+                    data-bs-trigger="focus"
+                    data-bs-title="Atención"
+                    data-bs-content="Orientación gratuita con cita previa.">
+                    Información
+                  </button>
+                </div>
+              </article>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+              <article class="card h-100">
+                <img src="imagenes/gato3.jpg" class="img-fluid fotoFicha card-img-top" alt="Nube" />
+                <div class="card-body">
+                  <h2 class="h5">Orientación para adoptar a Nube</h2>
+                  <p>Elige un rincón tranquilo para Nube.</p>
+                  <span
+                    class="d-inline-block"
+                    tabindex="0"
+                    data-bs-toggle="tooltip"
+                    title="Incluye detalles de la actividad">
+                    <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#ficha12">
+                      Ver ficha
+                    </button>
+                  </span>
+                  <button
+                    type="button"
+                    class="btn btn-outline-success"
+                    data-bs-toggle="popover"
+                    data-bs-trigger="focus"
+                    data-bs-title="Atención"
+                    data-bs-content="Orientación gratuita con cita previa.">
+                    Información
+                  </button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="modal fade" id="ficha00" tabindex="-1" aria-labelledby="ficha00Titulo" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h2 class="modal-title fs-5" id="ficha00Titulo">Visita a Luna</h2>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+            </div>
+            <div class="modal-body">
+              <p>Le gusta observar la calle desde la ventana.</p>
+              <p>Una persona del equipo te acompañará durante la visita.</p>
+              <a class="btn btn-success" href="contacto.html">Consultar disponibilidad</a>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="modal fade" id="ficha01" tabindex="-1" aria-labelledby="ficha01Titulo" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h2 class="modal-title fs-5" id="ficha01Titulo">Visita a Milo</h2>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+            </div>
+            <div class="modal-body">
+              <p>Le encanta seguir una pelota por el suelo.</p>
+              <p>Una persona del equipo te acompañará durante la visita.</p>
+              <a class="btn btn-success" href="contacto.html">Consultar disponibilidad</a>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="modal fade" id="ficha02" tabindex="-1" aria-labelledby="ficha02Titulo" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h2 class="modal-title fs-5" id="ficha02Titulo">Visita a Nube</h2>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+            </div>
+            <div class="modal-body">
+              <p>Busca un rincón tranquilo para descansar.</p>
+              <p>Una persona del equipo te acompañará durante la visita.</p>
+              <a class="btn btn-success" href="contacto.html">Consultar disponibilidad</a>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="modal fade" id="ficha10" tabindex="-1" aria-labelledby="ficha10Titulo" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h2 class="modal-title fs-5" id="ficha10Titulo">Orientación para adoptar a Luna</h2>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+            </div>
+            <div class="modal-body">
+              <p>Prepara un lugar de descanso para Luna.</p>
+              <p>El equipo resolverá tus dudas sobre la llegada a casa.</p>
+              <a class="btn btn-success" href="contacto.html">Consultar disponibilidad</a>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="modal fade" id="ficha11" tabindex="-1" aria-labelledby="ficha11Titulo" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h2 class="modal-title fs-5" id="ficha11Titulo">Orientación para adoptar a Milo</h2>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+            </div>
+            <div class="modal-body">
+              <p>Organiza una zona de juego para Milo.</p>
+              <p>El equipo resolverá tus dudas sobre la llegada a casa.</p>
+              <a class="btn btn-success" href="contacto.html">Consultar disponibilidad</a>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="modal fade" id="ficha12" tabindex="-1" aria-labelledby="ficha12Titulo" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h2 class="modal-title fs-5" id="ficha12Titulo">Orientación para adoptar a Nube</h2>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+            </div>
+            <div class="modal-body">
+              <p>Elige un rincón tranquilo para Nube.</p>
+              <p>El equipo resolverá tus dudas sobre la llegada a casa.</p>
+              <a class="btn btn-success" href="contacto.html">Consultar disponibilidad</a>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="menu text-white text-center py-3">Casa Bigotes · Salamanca, Ate</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="componentes.js"></script>
+  </body>
+</html>
